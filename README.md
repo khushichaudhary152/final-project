@@ -161,7 +161,7 @@ This project improved my understanding of Python, Pandas, Matplotlib, Seaborn, a
 ## VIDEO👩‍💻
 
 
-https://github.com/user-attachments/assets/66ef1f96-ccf1-4590-9143-25b20e7a9885
+(https://github.com/user-attachments/assets/66ef1f96-ccf1-4590-9143-25b20e7a9885)
 
 
 ## 𝑨𝒖𝒕𝒉𝒐𝒓 👩‍💻
