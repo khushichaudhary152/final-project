@@ -93,7 +93,7 @@ flowchart TD
     style T fill:#023047,color:#ffffff,stroke:#00b4d8
     style K fill:#219ebc,color:#ffffff
     style S fill:#8ecae6,color:#023047
-
+```
 
 ## 𝑫𝒂𝒕𝒂𝒔𝒆𝒕 𝑰𝒏𝒇𝒐𝒓𝒎𝒂𝒕𝒊𝒐𝒏 📊
 
@@ -119,7 +119,7 @@ flowchart TD
     style A fill:#023047,color:#ffffff,stroke:#00b4d8
     style I fill:#219ebc,color:#ffffff
     style E fill:#8ecae6,color:#023047
-
+```
 ## 𝑷𝒓𝒐𝒋𝒆𝒄𝒕 𝑾𝒐𝒓𝒌𝒇𝒍𝒐𝒘 🔄
 
 | Step | Workflow | Description |
